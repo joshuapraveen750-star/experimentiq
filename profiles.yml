@@ -1,0 +1,16 @@
+experimentiq:
+  target: local
+  outputs:
+    local:
+      type: duckdb
+      path: experimentiq.duckdb
+      threads: 1
+    bigquery:
+      type: bigquery
+      method: oauth
+      project: "{{ env_var('EXPERIMENTIQ_GCP_PROJECT', 'unset-project') }}"
+      dataset: experimentiq
+      location: US
+      threads: 1
+      job_execution_timeout_seconds: 120
+      maximum_bytes_billed: 100000000

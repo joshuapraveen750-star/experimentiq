@@ -1,0 +1,7 @@
+/target/
+/logs/
+/seeds/*.csv
+*.duckdb*
+__pycache__/
+.user.yml
+/.venv/
