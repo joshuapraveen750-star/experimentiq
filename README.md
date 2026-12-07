@@ -1,5 +1,5 @@
 # ExperimentIQ
-
+[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/joshua.praveen/viz/ExperimentIQ/ExperimentIQEmailCampaignABTest)
 ExperimentIQ audits a randomized retail email campaign from customer assignment through purchase lift and a rollout contribution model.
 
 | Two-week outcome | Control | Men's email | Women's email |
